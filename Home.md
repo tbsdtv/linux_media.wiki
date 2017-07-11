@@ -106,6 +106,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS6590</td></tr>
     <tr> <td>USB</td><td> </td></tr>
     <tr> <td> </td><td>TBS5520SE</td></tr>
+    <tr> <td> </td><td>TBS5580</td></tr>
 </table>
 
 
