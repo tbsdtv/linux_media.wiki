@@ -149,7 +149,9 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `#yum --enablerepo=elrepo-kernel install kernel-lt-devel kernel-lt -y`  
 `#grub2-set-default 0`  
 
-2.Restart to load the new kernel  
+2.Restart to load the new kernel and install gcc unzip  
+`#yum -y install gcc`  
+`#yum -y install unzip`  
 `#reboot`  
 
 3.Install some library  
