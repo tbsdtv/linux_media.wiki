@@ -159,13 +159,15 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 
 4.Install the SHA  
 `#wget https://sourceforge.net/projects/moiproamd/files/Files/Digest-SHA-5.93.tar.gz/download -O Digest-SHA-5.93.tar.gz`  
-`#tar xvf Digest-SHA-5.95.tar.gz`  
+`#tar xvf Digest-SHA-5.93.tar.gz`  
+`#cd Digest-SHA-5.93`  
 `#perl Makefile.PL`  
 `#make && make install`  
 
 5.Install Perl  
 `#wget https://sourceforge.net/projects/moiproamd/files/Files/perl-proc-processtable-master.zip/download -O perl-proc-processtable-master.zip`  
 `#unzip perl-proc-processtable-master.zip`  
+`#cd perl-proc-processtable-master`  
 `#perl Makefile.PL`  
 `#make && make install`  
 
