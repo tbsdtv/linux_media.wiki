@@ -99,6 +99,13 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 </table>
 
 <table>
+    <tr> <th>ISDB-T</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6814</td></tr>
+</table>
+
+
+<table>
     <tr> <th>Multi-Standard</th><th>Cards</th></tr>
     <tr> <td>PCI-E</td><td> </td></tr>
     <tr> <td> </td><td>TBS6522</td></tr>
