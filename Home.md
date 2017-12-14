@@ -27,6 +27,12 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `(now you can reboot or unload/reload modules manually:)`  
 `~/media_build $ sudo reboot`  
 
+**Optionaly needed if not installed already**
+If you build fails with the message
+`Can't locate Proc/ProcessTable.pm in @INC (you may need to install the Proc::ProcessTable module)`
+you should install
+`sudo apt-get install libproc-processtable-perl`
+
 **Currently supported cards:**
 <table>
     <tr> <th>ASI</th><th>Cards</th></tr>
