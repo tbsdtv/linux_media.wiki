@@ -8,8 +8,8 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `make dir DIR=../media`  
 `make distclean`  
 `make -j4`  
-`make install`  
-`reboot`  
+`sudo make install`  
+`sudo reboot`  
 
 ### **Firmware**
 `wget http://www.tbsdtv.com/download/document/linux/tbs-tuner-firmwares_v1.0.tar.bz2`  
