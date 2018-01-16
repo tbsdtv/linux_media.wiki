@@ -6,7 +6,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media`  
 `cd media_build`  
 `make dir DIR=../media`  
-`make distclean`  
+`make allyesconfig`  
 `make -j4`  
 `sudo make install`  
 `sudo reboot`  
