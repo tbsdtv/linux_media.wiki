@@ -60,6 +60,7 @@ sudo apt-get install libproc-processtable-perl
 ### HDMI
 
 - TBS6301
+- TBS6304
 
 ### DVB-S/S2 - PCI-E
 
