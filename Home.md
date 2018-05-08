@@ -51,93 +51,6 @@ Install the missing perl module
 sudo apt-get install libproc-processtable-perl
 ```
 
-## Currently supported cards
-
-### ASI
-
-- TBS690A
-
-### HDMI
-
-- TBS6301
-- TBS6304
-
-### DVB-S/S2 - PCI-E
-
-- TBS6922
-- TBS6922SE
-- TBS6902
-- TBS6903
-- TBS6980
-- TBS6981
-- TBS6982
-- TBS6983
-- TBS6984
-- TBS6985
-- TBS6904
-- TBS6905
-- TBS6908
-- TBS6909
-- TBS6991SE
-- TBS6910
-
-### DVB-S/S2 - USB
-
-- TBS5920
-- TBS5922
-- TBS5922SE
-- TBS5925
-- TBS5927
-- TBS5980
-- TBS5990
-
-### DVB-S/S2 - PCI
-
-- TBS8922
-
-### DVB-T/T2/C - PCI-E
-
-- TBS6220
-- TBS6221
-- TBS6280
-- TBS6281
-- TBS6281SE
-- TBS6284
-- TBS6285
-- TBS6290SE
-- TBS6205
-- TBS6209
-
-### DVB-T/T2/C - Mini PCI-E
-
-- TBS7220
-
-### DVB-T/T2/C - USB
-
-- TBS5220
-- TBS5880
-- TBS5881
-- TBS5280
-- TBS5281
-
-### ATSC - PCI-E
-
-- TBS6704
-
-### ISDB-T - PCI-E
-- TBS6814
-
-### Multi-standard - PCI-E
-
-- TBS6522
-- TBS6528
-- TBS6590
-
-### Multi-standard - USB
-
-- TBS5520SE
-- TBS5580
-
 ## FAQ
 
 1. **/bin/sh: 1: lsdiff: not found**
@@ -224,6 +137,93 @@ sudo apt-get install libproc-processtable-perl
    ```
 
 6. Start install the open source driver, then start install the driver.
+
+## Currently supported cards
+
+### ASI
+
+- TBS690A
+
+### HDMI
+
+- TBS6301
+- TBS6304
+
+### DVB-S/S2 - PCI-E
+
+- TBS6922
+- TBS6922SE
+- TBS6902
+- TBS6903
+- TBS6980
+- TBS6981
+- TBS6982
+- TBS6983
+- TBS6984
+- TBS6985
+- TBS6904
+- TBS6905
+- TBS6908
+- TBS6909
+- TBS6991SE
+- TBS6910
+
+### DVB-S/S2 - USB
+
+- TBS5920
+- TBS5922
+- TBS5922SE
+- TBS5925
+- TBS5927
+- TBS5980
+- TBS5990
+
+### DVB-S/S2 - PCI
+
+- TBS8922
+
+### DVB-T/T2/C - PCI-E
+
+- TBS6220
+- TBS6221
+- TBS6280
+- TBS6281
+- TBS6281SE
+- TBS6284
+- TBS6285
+- TBS6290SE
+- TBS6205
+- TBS6209
+
+### DVB-T/T2/C - Mini PCI-E
+
+- TBS7220
+
+### DVB-T/T2/C - USB
+
+- TBS5220
+- TBS5880
+- TBS5881
+- TBS5280
+- TBS5281
+
+### ATSC - PCI-E
+
+- TBS6704
+
+### ISDB-T - PCI-E
+- TBS6814
+
+### Multi-standard - PCI-E
+
+- TBS6522
+- TBS6528
+- TBS6590
+
+### Multi-standard - USB
+
+- TBS5520SE
+- TBS5580
 
 ## More info
 
