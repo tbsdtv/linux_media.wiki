@@ -1,6 +1,6 @@
 ## Support
 
-If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.
+If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.  
 **For TBS6909x driver please contact our support@tbsdtv.com to get the driver package**.
 
 ## **Downloading and building**
