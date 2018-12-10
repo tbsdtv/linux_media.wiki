@@ -224,7 +224,8 @@ sudo apt-get install libproc-processtable-perl
 ### Multi-standard - USB
 
 - TBS5520SE
-- TBS5580
+- TBS5580 
+- TBS5590
 
 ## More info
 
