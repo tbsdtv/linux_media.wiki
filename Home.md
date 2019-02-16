@@ -139,6 +139,14 @@ sudo apt-get install libproc-processtable-perl
 
 6. Start install the open source driver, then start install the driver.
 
+## For Debian please try this
+uname -r to get the kernel version 
+# uname -r
+4.9.0-8-amd64
+# apt-get install linux-headers-4.9.0-8-amd64
+
+Then start install the driver
+
 ## Currently supported cards
 
 ### ASI
