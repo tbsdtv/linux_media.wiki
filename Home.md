@@ -141,10 +141,11 @@ sudo apt-get install libproc-processtable-perl
 
 ## For Debian please try this
 uname -r to get the kernel version 
-# uname -r
-4.9.0-8-amd64
-# apt-get install linux-headers-4.9.0-8-amd64
-
+```
+  # uname -r
+  4.9.0-8-amd64
+  # apt-get install linux-headers-4.9.0-8-amd64
+```
 Then start install the driver
 
 ## Currently supported cards
