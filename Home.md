@@ -230,6 +230,7 @@ Then start install the driver
 - TBS6522
 - TBS6528
 - TBS6590
+- TBS6504
 
 ### Multi-standard - USB
 
