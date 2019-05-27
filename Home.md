@@ -158,6 +158,7 @@ Then start install the driver
 
 - TBS6301
 - TBS6304
+- TBS6314
 
 ### DVB-S/S2 - PCI-E
 
