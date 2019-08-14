@@ -148,6 +148,12 @@ uname -r to get the kernel version
 ```
 Then start install the driver
 
+## For OpenSUSE (working for Tumbleweed 5.2.7 2019-08-10)
+```
+zypper install gcc make git kernel-source patchutils perl-Proc-ProcessTable
+```
+The continue the installation
+
 ## Currently supported cards
 
 ### ASI
