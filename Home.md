@@ -152,7 +152,7 @@ Then start install the driver
 ```
 zypper install gcc make git kernel-source patchutils perl-Proc-ProcessTable
 ```
-The continue the installation
+Then continue the installation
 
 ## Currently supported cards
 
