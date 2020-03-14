@@ -148,11 +148,17 @@ uname -r to get the kernel version
 ```
 Then start install the driver
 
-## For OpenSUSE (working for Tumbleweed 5.2.7 2019-08-10)
+## For OpenSUSE Tumbleweed (working for 5.2.7 2019-08-10)
 ```
 zypper install gcc make git kernel-source patchutils perl-Proc-ProcessTable
 ```
 Then continue the installation
+
+## For OpenSUSE Leap (not-working for 15.1 with kernel 4.12.x)
+```
+A number of errors occur including EPOLL... vs POLL... headers (an easy edit)
+But I've been unable to get a working compilation on this kernel
+```
 
 ## Currently supported cards
 
