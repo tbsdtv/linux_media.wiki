@@ -1,6 +1,6 @@
 Changing between dvb systems on hybrid cards.
 
-Debian jessie and higher; Ubuntu 16.04 and later (at least up to 20.04):
+Debian Jessie (2015) and higher; Ubuntu 16.04 and later (at least up to 20.04):
 
 ```
 apt-get install dvb-tools
