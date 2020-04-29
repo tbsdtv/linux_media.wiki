@@ -19,7 +19,7 @@ Supported delivery systems:
      DVBC/ANNEX_B
 ```
 
-To work with different adapter and frontend hardware (e.g. /dev/dvb/adapter{A}/frontend{F}):
+To work with different adapter and frontend hardware (e.g. `/dev/dvb/adapter{A}/frontend{F}`):
 ```
 $ dvb-fe-tool -a {A} -f {F}
 ```
