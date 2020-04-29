@@ -13,7 +13,7 @@ $ sudo pacman -S v4l-utils
 ```
 
 # Usage
-To choose DVB-C
+To choose European DVB-C (USA is Annex B)
 ```
 dvb-fe-tool --set-delsys=DVBC/ANNEX_A
 ```
