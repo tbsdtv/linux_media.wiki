@@ -30,6 +30,10 @@ make
 [source,shell]
 ----
 ~/media_build $ sudo make rmmod
+#
+# Old kernel trees use the module name "saa716x_budget", newer trees use "saa716x_tbs_dvb".
+# The "int_type=1" may or may not be needed.
+#
 ~/media_build $ sudo modprobe saa716x_tbs_dvb int_type=1
 ----
 
