@@ -156,8 +156,3 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS5520SE
 - TBS5580 
 - TBS5590
-
-## More info
-
-Please refer to LinuxTV wiki page for more info about the build process:
-[LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers)
