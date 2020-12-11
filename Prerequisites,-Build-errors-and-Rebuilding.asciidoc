@@ -1,4 +1,4 @@
-# Build pre-requisites
+# Build prerequisites
 
 ## Debian/Ubuntu
    
