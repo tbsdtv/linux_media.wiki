@@ -20,7 +20,7 @@ make -j4
 sudo make install
 ```
 
-See [Pre-requisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Pre-requisites,-Build-errors-and-Rebuilding) for more details.
+See [Prerequisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Prerequisites,-Build-errors-and-Rebuilding) for more details.
 
 
 ## Installation
