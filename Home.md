@@ -5,7 +5,7 @@ If you have any any questions, please send an email to support@tbsdtv.com. Your 
 
 ## Downloading and building
 
-The [upstream source code](https://git.linuxtv.org/) does not contain all the TBS drivers. Download the source code from TBS:
+The [upstream LinuxTV source code](https://git.linuxtv.org/) does not contain all the TBS drivers. Download the source code from TBS:
 ```
 git clone https://github.com/tbsdtv/media_build.git
 git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
@@ -20,8 +20,7 @@ make -j4
 sudo make install
 ```
 
-See [Prerequisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Prerequisites,-Build-errors-and-Rebuilding) for more details.
-
+See [Prerequisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Prerequisites,-Build-errors-and-Rebuilding) for more details and the [upstream LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) for more background.
 
 ## Installation
 
