@@ -143,6 +143,9 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 ### ISDB-T - PCI-E
 - TBS6814
 
+### DTMB - PCI-E
+- TBS6514
+
 ### Multi-standard - PCI-E
 
 - TBS6522
