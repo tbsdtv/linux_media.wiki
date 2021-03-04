@@ -96,6 +96,10 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6909
 - TBS6991SE
 - TBS6910
+- TBS6903X
+- TBS6909X
+- TBS6902SE
+- TBS6904SE
 
 ### DVB-S/S2 - USB
 
@@ -152,9 +156,11 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6528
 - TBS6590
 - TBS6504
+- TBS6508
 
 ### Multi-standard - USB
 
+- TBS5520
 - TBS5520SE
 - TBS5580 
 - TBS5590
