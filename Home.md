@@ -110,6 +110,7 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS5927
 - TBS5980
 - TBS5990
+- TBS5930
 
 ### DVB-S/S2 - PCI
 
