@@ -97,7 +97,7 @@ But I've been unable to get a working compilation on this kernel
    cp v4l/drx39xxj.h v4l/drx39xyj/
    ```
 
-1. If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your
+2. If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your
    previous Media Tree installation (usually duplicated modules in two different places). The brute-force approach is to simply do:
    ```
    sudo rm -rf /lib/modules/``uname -r``/kernel/drivers/media/*
