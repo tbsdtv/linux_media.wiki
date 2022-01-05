@@ -88,6 +88,12 @@ A number of errors occur including EPOLL... vs POLL... headers (an easy edit)
 But I've been unable to get a working compilation on this kernel
 ```
 
+# Can not load the driver after build
+```
+Please check the Secure Boot whether is enabled, you can disable it with this guide:
+https://wiki.ubuntu.com/UEFI/SecureBoot/DKMS
+```
+
 # Build errors
 
 
@@ -97,7 +103,7 @@ But I've been unable to get a working compilation on this kernel
    cp v4l/drx39xxj.h v4l/drx39xyj/
    ```
 
-1. If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your
+2. If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your
    previous Media Tree installation (usually duplicated modules in two different places). The brute-force approach is to simply do:
    ```
    sudo rm -rf /lib/modules/``uname -r``/kernel/drivers/media/*
