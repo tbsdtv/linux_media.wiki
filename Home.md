@@ -12,6 +12,7 @@ git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 ```
 
 Update the gcc to 7 or higher:
+ 
 CentOS
 ```
 sudo yum install centos-release-scl
