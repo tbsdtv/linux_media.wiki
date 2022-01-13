@@ -11,6 +11,17 @@ git clone https://github.com/tbsdtv/media_build.git
 git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 ```
 
+Update the gcc to 7 or higher:
+```
+sudo yum install centos-release-scl
+sudo yum install devtoolset-8-gcc*
+scl enable devtoolset-8 bash
+mv /usr/bin/gcc /usr/bin/gcc-bkk
+mv /usr/bin/g++ /usr/bin/g++-bkk
+ln -s /opt/rh/devtoolset-8/root/usr/bin/gcc /usr/bin/gcc
+ln -s /opt/rh/devtoolset-8/root/usr/bin/g++ /usr/bin/g++
+```
+
 Build the media_build drivers:
 ```
 cd media_build
