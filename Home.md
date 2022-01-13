@@ -12,6 +12,7 @@ git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 ```
 
 Update the gcc to 7 or higher:
+CentOS
 ```
 sudo yum install centos-release-scl
 sudo yum install devtoolset-8-gcc*
@@ -20,6 +21,16 @@ mv /usr/bin/gcc /usr/bin/gcc-bkk
 mv /usr/bin/g++ /usr/bin/g++-bkk
 ln -s /opt/rh/devtoolset-8/root/usr/bin/gcc /usr/bin/gcc
 ln -s /opt/rh/devtoolset-8/root/usr/bin/g++ /usr/bin/g++
+```
+Ubuntu
+```
+sudo apt-get update
+sudo apt-get install gcc-8
+sudo apt-get install g++-8
+cd /usr/bin
+sudo rm gcc g++
+sudo ln -s gcc-8 gcc
+sudo ln -s g++-8 g++
 ```
 
 Build the media_build drivers:
