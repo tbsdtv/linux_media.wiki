@@ -39,6 +39,8 @@ Build the media_build drivers:
 cd media_build
 make dir DIR=../media
 make allyesconfig
+sed -i -r 's/(^CONFIG.*_RC.*=)./\1n/g' v4l/.config
+sed -i -r 's/(^CONFIG.*_IR.*=)./\1n/g' v4l/.config
 make -j4
 sudo make install
 ```
