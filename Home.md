@@ -10,7 +10,7 @@ The [upstream LinuxTV source code](https://git.linuxtv.org/) does not contain al
 git clone https://github.com/tbsdtv/media_build.git
 git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 ```
-
+Check the gcc version,the drivers do not support the version lower than 7.
 Update the gcc to 7 or higher:
  
 CentOS
@@ -121,10 +121,12 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6909
 - TBS6991SE
 - TBS6910
+- TBS6910SE
 - TBS6903X
 - TBS6909X
 - TBS6902SE
 - TBS6904SE
+- TBS6909SE
 
 ### DVB-S/S2 - USB
 
@@ -153,6 +155,7 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6290SE
 - TBS6205
 - TBS6209
+- TBS6209SE
 
 ### DVB-T/T2/C - Mini PCI-E
 
@@ -190,3 +193,4 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS5520SE
 - TBS5580 
 - TBS5590
+- TBS5530
