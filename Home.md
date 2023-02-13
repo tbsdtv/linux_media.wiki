@@ -23,7 +23,7 @@ mv /usr/bin/g++ /usr/bin/g++-bkk
 ln -s /opt/rh/devtoolset-8/root/usr/bin/gcc /usr/bin/gcc
 ln -s /opt/rh/devtoolset-8/root/usr/bin/g++ /usr/bin/g++
 ```
-Ubuntu
+Ubuntu (If your gcc version is lower than gcc8 please update to gcc8 or newer version)
 ```
 sudo apt-get update
 sudo apt-get install gcc-8
