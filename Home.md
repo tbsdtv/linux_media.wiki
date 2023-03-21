@@ -1,7 +1,7 @@
 ## Support
 
 If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.  
-support kernel version from v4.5-5.18
+support kernel version from v4.14-6.2
 
 ## Downloading and building
 
@@ -156,6 +156,7 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6205
 - TBS6209
 - TBS6209SE
+- TBS6205SE
 
 ### DVB-T/T2/C - Mini PCI-E
 
@@ -168,6 +169,7 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS5881
 - TBS5280
 - TBS5281
+- TBS5230
 
 ### ATSC - PCI-E
 
