@@ -102,6 +102,11 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6301
 - TBS6304
 - TBS6314
+- TBS6302SE
+- TBS6304SE
+- TBS6302X
+- TBS6304X
+- TBS6304T
 
 ### DVB-S/S2 - PCI-E
 
