@@ -1,7 +1,7 @@
 ## Support
 
 If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.  
-support kernel version from v4.14-6.12
+support kernel version from v4.14-6.13
 
 ## Downloading and building
 
