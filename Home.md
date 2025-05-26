@@ -4,30 +4,6 @@ If you have any any questions, please send an email to support@tbsdtv.com. Your 
 support kernel version from v4.19-6.14
 
 
-Check the gcc version,the drivers do not support the version lower than 7.
-Update the gcc to 7 or higher:
- 
-CentOS
-```
-sudo yum install centos-release-scl
-sudo yum install devtoolset-8-gcc*
-scl enable devtoolset-8 bash
-mv /usr/bin/gcc /usr/bin/gcc-bkk
-mv /usr/bin/g++ /usr/bin/g++-bkk
-ln -s /opt/rh/devtoolset-8/root/usr/bin/gcc /usr/bin/gcc
-ln -s /opt/rh/devtoolset-8/root/usr/bin/g++ /usr/bin/g++
-```
-Ubuntu (If your gcc version is lower than gcc8 please update to gcc8 or newer version)
-```
-sudo apt-get update
-sudo apt-get install gcc-8
-sudo apt-get install g++-8
-cd /usr/bin
-sudo rm gcc g++
-sudo ln -s gcc-8 gcc
-sudo ln -s g++-8 g++
-```
-
 ## Downloading and building
 
 The [upstream LinuxTV source code](https://git.linuxtv.org/) does not contain all the TBS drivers. Download the source code from TBS:
@@ -36,6 +12,7 @@ git clone https://github.com/tbsdtv/media_build.git
 git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 ```
 Build the media_build drivers:
+Any errors,See [Prerequisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Prerequisites,-Build-errors-and-Rebuilding) for more details and the [upstream LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) for more background.
 ```
 cd media_build
 make dir DIR=../media
@@ -52,8 +29,6 @@ wget http://www.tbsdtv.com/download/document/linux/tbs-tuner-firmwares_v1.0.tar.
 sudo tar jxvf tbs-tuner-firmwares_v1.0.tar.bz2 -C /lib/firmware/
 ```
 
-
-See [Prerequisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Prerequisites,-Build-errors-and-Rebuilding) for more details and the [upstream LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) for more background.
 
 ## Installation
 
