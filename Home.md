@@ -133,6 +133,9 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6904SE
 - TBS6909SE
 
+### DVB-S/S2/S2X - Mini PCI-E
+- TBS7901
+
 ### DVB-S/S2 - USB
 
 - TBS5920
