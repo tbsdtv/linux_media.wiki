@@ -13,6 +13,8 @@ git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 ```
 Build the media_build drivers:
 Any errors,See [Prerequisites, Build errors and Rebuilding](https://github.com/tbsdtv/linux_media/wiki/Prerequisites,-Build-errors-and-Rebuilding) for more details and the [upstream LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) for more background.
+
+When problems with other drivers occur after installation, e.g. graphic driver, than skipping the remote drivers can fix the issues.
 ```
 cd media_build
 make dir DIR=../media
