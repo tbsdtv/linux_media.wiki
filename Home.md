@@ -1,8 +1,12 @@
 ## Support
 
 If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.  
-support kernel version from v4.19-6.14
+support kernel version from v4.19-6.14.
 
+if your kernel version from v6.8 to 7.0, please use this command to install the drivers (with root permission),but this drivers do not support the old modules(15 years ago): 
+```
+curl -sSf https://www.tbsdtv.com/download/document/linux/drv-tbs.sh | sh
+```
 
 ## Downloading and building
 
