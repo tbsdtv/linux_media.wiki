@@ -76,9 +76,17 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 
 ## Currently supported cards
 
+### SDI
+
+- TBS6324
+- TBS6322
+- TBS6331R-SDI
+
+
 ### ASI
 
 - TBS690A
+- TBS6331R-ASI
 
 ### HDMI
 
@@ -90,6 +98,8 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6302X
 - TBS6304X
 - TBS6304T
+- TBS6314R
+- TBS6311R
 
 ### DVB-S/S2 - PCI-E
 
