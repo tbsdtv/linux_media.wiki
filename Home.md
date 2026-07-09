@@ -101,6 +101,15 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6311R
 - TBS6314R
 
+### Modulator
+
+- TBS6004
+- TBS6014
+- TBS6032
+- TBS6104
+- TBS6214
+- TBS690B
+
 ### DVB-S/S2 - PCI-E
 
 - TBS6922
