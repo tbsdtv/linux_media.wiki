@@ -1,7 +1,7 @@
 ## Support
 
 More detail guide please check this 
-[[guide](url)](https://www.tbsiptv.com/help_center/tbs_driver_installation/linux.html)
+[TBS Linux Driver Installation](https://www.tbsiptv.com/help_center/tbs_driver_installation/linux.html)
 
 If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.  
 support kernel version from v4.19-6.14.
