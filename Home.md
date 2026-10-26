@@ -86,10 +86,14 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6331R-SDI
 
 
-### ASI
+### ASI Input
 
 - TBS690A
 - TBS6331R-ASI
+
+### ASI Output
+
+- TBS690B-Lite
 
 ### HDMI
 
@@ -190,6 +194,14 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 - TBS6704
 
 ### ISDB-T - PCI-E
+- TBS6281se V2
+- TBS6205se
+- TBS6216
+- TBS6209se
+- TBS6290se
+- TBS6522H
+- TBS6504H
+- TBS6508
 - TBS6814
 
 ### DTMB - PCI-E
